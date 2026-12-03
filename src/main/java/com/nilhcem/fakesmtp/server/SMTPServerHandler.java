@@ -37,6 +37,10 @@ public enum SMTPServerHandler {
 	 */
 	public void startServer(int port, InetAddress bindAddress) throws BindPortException, OutOfRangePortException {
 		LOGGER.debug("Starting server on port {}", port);
+		if (port < 0 || port > 65535) {
+			LOGGER.error("Port {} out of range.", port);
+			throw new OutOfRangePortException(new IllegalArgumentException("port out of range: " + port), port);
+		}
 		try {
 			smtpServer.setBindAddress(bindAddress);
 			smtpServer.setPort(port);
