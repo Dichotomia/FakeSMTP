@@ -78,13 +78,13 @@
 		<finalName>fakeSMTP-${project.version}</finalName>
 
 		<plugins>
-			<!-- Use JDK 17 -->
+			<!-- Use JDK 25 -->
 			<plugin>
 				<groupId>org.apache.maven.plugins</groupId>
 				<artifactId>maven-compiler-plugin</artifactId>
 				<version>3.16.0</version>
 				<configuration>
-					<release>17</release>
+					<release>25</release>
 				</configuration>
 			</plugin>
 
@@ -199,7 +199,7 @@
 							<configuration>
 								<linkXref>true</linkXref>
 								<sourceEncoding>utf-8</sourceEncoding>
-								<targetJdk>17</targetJdk>
+								<targetJdk>25</targetJdk>
 							</configuration>
 						</plugin>
 
